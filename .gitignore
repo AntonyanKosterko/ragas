@@ -84,10 +84,11 @@ Thumbs.db
 logs/
 log/
 
-# Test results
+# Test results and reports
 test_results/
 *.json.bak
 system_check_report.json
+test_results.json
 
 # Temporary files
 *.tmp
@@ -102,25 +103,16 @@ tmp/
 *.pickle
 *.joblib
 
-# Data files (optional - uncomment if you don't want to track data)
-# *.csv
-# *.tsv
-# *.json
-# *.parquet
+# Flask specific
+instance/
+flask_app.log
 
-# Keep important JSON files but ignore large ones
+# Keep important files
 !russian_qa_dataset.json
 !requirements.txt
 !README.md
-!*.md
-
-# Keep Python source files
 !*.py
-
-# Keep shell scripts
 !*.sh
-
-# Keep configuration files
 !*.txt
 !*.yml
 !*.yaml

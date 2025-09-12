@@ -139,12 +139,25 @@ RAG/
 ├── vector_database.py         # Работа с векторной БД
 ├── models.py                  # Модели эмбеддингов и генерации
 ├── russian_qa_dataset.py      # Создание датасета
-├── test_rag.py               # Тестирование системы
-├── requirements.txt          # Зависимости
-├── README.md                 # Документация
+├── quick_test.py              # Быстрый тест системы
+├── check_system.py            # Проверка системы
+├── run_rag.py                 # Интерактивный режим
+├── web_app.py                 # Веб-приложение
+├── start_web.py               # Запуск веб-приложения
+├── requirements.txt           # Зависимости
+├── README.md                  # Документация
 ├── russian_qa_dataset.json   # Датасет (создается автоматически)
-├── chroma_db/                # Векторная база данных
-└── test_results.json         # Результаты тестирования
+├── chroma_db/                 # Векторная база данных
+├── static/                    # Статические файлы веб-приложения
+│   ├── css/style.css
+│   └── js/app.js
+├── templates/                 # Шаблоны веб-приложения
+│   └── index.html
+└── docs/                      # Документация
+    ├── TESTING_GUIDE.md
+    ├── QUICK_START.md
+    ├── GITHUB_SETUP.md
+    └── WEB_APP_FIXED.md
 ```
 
 ## Настройка моделей
